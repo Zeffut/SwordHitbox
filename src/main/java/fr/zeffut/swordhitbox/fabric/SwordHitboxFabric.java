@@ -17,7 +17,6 @@ import java.util.Map;
 import net.fabricmc.api.ClientModInitializer;
 //? if >=26.2 {
 import net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderContext;
 import net.minecraft.client.Minecraft;
 import net.minecraft.world.phys.Vec3;
 //?} else if >=26.1 {

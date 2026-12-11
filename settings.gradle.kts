@@ -20,7 +20,7 @@ stonecutter {
         // each pointing at the matching loader buildscript.
         fun mc(version: String, vararg loaders: String) = loaders.forEach { loader ->
             version("$version-$loader", version).buildscript =
-                if (version == "26.3" && loader == "fabric") "build.fabric-modern.gradle.kts"
+                if ((version == "26.3" || version == "26.4") && loader == "fabric") "build.fabric-modern.gradle.kts"
                 else "build.$loader.gradle.kts"
         }
 
@@ -33,6 +33,8 @@ stonecutter {
         mc("26.1.1", "fabric", "neoforge")
         mc("26.2", "fabric")
         mc("26.3", "fabric", "neoforge")
+        // NeoForge 26.4 is still beta-only (26.4.0.x-beta): Fabric only for now.
+        mc("26.4", "fabric")
         vcsVersion = "1.21.11-fabric"
     }
 }
